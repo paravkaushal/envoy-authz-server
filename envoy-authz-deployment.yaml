@@ -16,6 +16,7 @@ spec:
       containers:
       - name: authz-server
         image: paravkaushal/envoy-authz-server:v3
+        imagePullPolicy: Always
         ports:
         - containerPort: 9000
 ---
